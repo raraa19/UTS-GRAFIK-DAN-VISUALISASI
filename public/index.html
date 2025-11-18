@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard IPM NTB - UTS</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Dashboard IPM Provinsi NTB</h1>
+    <div class="identitas">
+      <span>Nama: <strong>BAIQ RARA SINAR ARIAN</strong></span>
+      <span>NIM: <strong>SI20230008</strong></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="metrics" id="metrics">
+      <!-- kartu metrik dinamis -->
+    </section>
+
+    <section class="table-section">
+      <h2>Tabel Data (preview)</h2>
+      <div class="table-wrapper">
+        <table id="ipmTable">
+          <thead>
+            <tr>
+              <th>Prov/Kota</th>
+              <th>Jenis Kelamin</th>
+              <th>IPM</th>
+              <th>Tahun</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="charts-grid">
+      <div class="card"><canvas id="chartLine"></canvas></div>
+      <div class="card"><canvas id="chartBarGender"></canvas></div>
+      <div class="card"><canvas id="chartStacked"></canvas></div>
+      <div class="card"><canvas id="chartPieRegion"></canvas></div>
+      <div class="card"><canvas id="chartHorizontalTop5"></canvas></div>
+      <div class="card"><canvas id="chartRadar"></canvas></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>UTS - Sistem Dashboard | Sumber: dataset NTB</small>
+  </footer>
+</body>
+</html>
